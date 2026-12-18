@@ -1,0 +1,129 @@
+chamber,year,model,races,wrong_calls,contested_races,contested_wrong_calls,contested_wrong_share
+house,1868,pre-1946 set A,196,22,190,22,0.1158
+house,1870,pre-1946 set A,231,79,225,79,0.3511
+house,1872,pre-1946 set A,267,56,262,56,0.2137
+house,1874,pre-1946 set A,289,68,258,68,0.2636
+house,1876,pre-1946 set A,299,51,286,51,0.1783
+house,1878,pre-1946 set A,291,118,250,118,0.4720
+house,1880,pre-1946 set A,293,41,272,41,0.1507
+house,1882,pre-1946 set A,321,88,276,88,0.3188
+house,1884,pre-1946 set A,326,57,297,57,0.1919
+house,1886,pre-1946 set A,329,77,278,77,0.2770
+house,1888,pre-1946 set A,333,32,317,32,0.1009
+house,1890,pre-1946 set A,336,56,310,56,0.1806
+house,1892,pre-1946 set A,353,46,320,46,0.1437
+house,1894,pre-1946 set A,357,42,317,42,0.1325
+house,1896,pre-1946 set A,354,60,329,60,0.1824
+house,1898,pre-1946 set A,356,78,326,78,0.2393
+house,1900,pre-1946 set A,357,26,341,26,0.0762
+house,1902,pre-1946 set A,380,79,336,79,0.2351
+house,1904,pre-1946 set A,380,40,350,40,0.1143
+house,1906,pre-1946 set A,380,46,325,46,0.1415
+house,1908,pre-1946 set A,384,38,345,38,0.1101
+house,1910,pre-1946 set A,389,70,333,70,0.2102
+house,1912,pre-1946 set A,416,75,345,75,0.2174
+house,1914,pre-1946 set A,427,76,349,76,0.2178
+house,1916,pre-1946 set A,414,43,372,43,0.1156
+house,1918,pre-1946 set B,428,54,304,54,0.1776
+house,1920,pre-1946 set B,430,69,364,69,0.1896
+house,1922,pre-1946 set B,434,65,359,65,0.1811
+house,1924,pre-1946 set B,441,36,373,36,0.0965
+house,1926,pre-1946 set B,435,19,341,19,0.0557
+house,1928,pre-1946 set B,435,37,360,37,0.1028
+house,1930,pre-1946 set B,441,61,331,61,0.1843
+house,1932,pre-1946 set B,394,92,337,92,0.2730
+house,1934,pre-1946 set B,431,119,339,119,0.3510
+house,1936,pre-1946 set B,428,39,379,39,0.1029
+house,1938,pre-1946 set B,431,49,341,49,0.1437
+house,1940,pre-1946 set B,428,38,353,38,0.1076
+house,1942,pre-1946 set B,429,30,322,30,0.0932
+house,1944,pre-1946 set B,433,45,368,44,0.1196
+house,1946,pre-1946 set B,431,42,349,42,0.1203
+house,1948,pre-1946 set B,430,64,354,64,0.1808
+house,1950,production,438,38,344,38,0.1105
+house,1952,production,434,39,342,39,0.1140
+house,1954,production,439,56,355,56,0.1577
+house,1956,production,435,19,363,19,0.0523
+house,1958,production,440,48,345,48,0.1391
+house,1960,production,438,35,360,35,0.0972
+house,1962,production,435,55,379,55,0.1451
+house,1964,production,440,57,397,57,0.1436
+house,1966,production,439,60,381,60,0.1575
+house,1968,production,439,20,391,20,0.0512
+house,1970,production,444,40,381,40,0.1050
+house,1972,production,444,31,388,31,0.0799
+house,1974,production,445,57,385,57,0.1481
+house,1976,production,441,29,389,29,0.0746
+house,1978,production,441,53,374,53,0.1417
+house,1980,production,441,42,391,42,0.1074
+house,1982,production,443,40,384,40,0.1042
+house,1984,production,442,20,377,20,0.0531
+house,1986,production,439,17,367,17,0.0463
+house,1988,production,441,13,364,13,0.0357
+house,1990,production,446,22,364,22,0.0604
+house,1992,production,441,56,411,56,0.1363
+house,1994,production,442,52,396,52,0.1313
+house,1996,production,440,36,420,36,0.0857
+house,1998,production,444,40,350,40,0.1143
+house,2000,production,438,16,375,16,0.0427
+house,2002,production,444,24,364,24,0.0659
+house,2004,production,440,11,375,11,0.0293
+house,2006,production,439,31,384,31,0.0807
+house,2008,production,448,36,391,36,0.0921
+house,2010,production,444,52,415,52,0.1253
+house,2012,production,441,19,396,19,0.0480
+house,2014,production,443,14,366,14,0.0383
+house,2016,production,439,11,375,11,0.0293
+house,2018,production,445,30,404,30,0.0743
+house,2020,production,442,17,414,17,0.0411
+house,2022,production,449,31,414,31,0.0749
+house,2024,production,444,12,407,12,0.0295
+senate,1918,pre-1946 set B,38,5,30,5,0.1667
+senate,1920,pre-1946 set B,32,7,30,7,0.2333
+senate,1922,pre-1946 set B,36,9,34,9,0.2647
+senate,1924,pre-1946 set B,32,5,29,5,0.1724
+senate,1926,pre-1946 set B,36,2,31,2,0.0645
+senate,1928,pre-1946 set B,37,8,34,8,0.2353
+senate,1930,pre-1946 set B,34,4,27,4,0.1481
+senate,1932,pre-1946 set B,35,11,32,11,0.3438
+senate,1934,pre-1946 set B,36,18,32,18,0.5625
+senate,1936,pre-1946 set B,35,6,31,6,0.1935
+senate,1938,pre-1946 set B,35,7,33,7,0.2121
+senate,1940,pre-1946 set B,35,8,31,8,0.2581
+senate,1942,pre-1946 set B,36,3,27,3,0.1111
+senate,1944,pre-1946 set B,35,5,33,5,0.1515
+senate,1946,pre-1946 set B,37,7,35,7,0.2000
+senate,1948,pre-1946 set B,32,6,28,6,0.2143
+senate,1960,production,34,3,30,3,0.1000
+senate,1962,production,40,16,39,16,0.4103
+senate,1964,production,35,3,34,3,0.0882
+senate,1966,production,35,8,32,8,0.2500
+senate,1968,production,34,8,32,8,0.2500
+senate,1970,production,35,10,34,10,0.2941
+senate,1972,production,34,9,34,9,0.2647
+senate,1974,production,34,5,31,5,0.1613
+senate,1976,production,33,13,31,13,0.4194
+senate,1978,production,35,10,33,10,0.3030
+senate,1980,production,34,17,34,17,0.5000
+senate,1982,production,33,5,33,5,0.1515
+senate,1984,production,34,4,34,4,0.1176
+senate,1986,production,34,10,34,10,0.2941
+senate,1988,production,33,7,33,7,0.2121
+senate,1990,production,35,4,31,4,0.1290
+senate,1992,production,36,8,36,8,0.2222
+senate,1994,production,35,10,35,10,0.2857
+senate,1996,production,34,7,34,7,0.2059
+senate,1998,production,34,11,34,11,0.3235
+senate,2000,production,34,9,33,9,0.2727
+senate,2002,production,34,9,30,9,0.3000
+senate,2004,production,34,2,33,2,0.0606
+senate,2006,production,33,7,32,7,0.2188
+senate,2008,production,35,7,34,7,0.2059
+senate,2010,production,37,7,36,7,0.1944
+senate,2012,production,33,6,33,6,0.1818
+senate,2014,production,36,3,35,3,0.0857
+senate,2016,production,34,4,33,4,0.1212
+senate,2018,production,35,6,34,6,0.1765
+senate,2020,production,35,3,34,3,0.0882
+senate,2022,production,35,5,35,5,0.1429
+senate,2024,production,34,3,34,3,0.0882
