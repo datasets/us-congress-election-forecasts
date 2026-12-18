@@ -1,7 +1,7 @@
 {
   "name": "us-congress-election-forecasts",
   "title": "US House and Senate Election Forecasts, 1868-2024",
-  "description": "House races have got easier to call. A forecast built only from earlier elections, with no polls, picked the wrong winner in about 45 contested House races an election in the 1960s and about 20 in the 2020s. Race-by-race forecasts with predictive intervals for every US House election from 1868 to 2024 and Senate election from 1918, with yearly accuracy scores and candidate effects, from Ebanks, Katz and King's ElectIt.",
+  "description": "House races have got easier to call. A forecast built only from earlier elections, with no polls, picked the wrong winner in about 45 contested House races an election in the 1960s and about 20 in 2020-2024. Race-by-race forecasts with predictive intervals for the US House races of 1868 to 2024 and Senate races from 1918 that the authors' model covers, with yearly accuracy scores and candidate effects, from Ebanks, Katz and King's ElectIt.",
   "status": "enriched",
   "version": "2026.12.0",
   "keywords": [
@@ -21,7 +21,7 @@
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "title": "Chosen by DataHub: the authors publish the data (\"We make these forecasts (including all data, methods, and procedures) public\") but state no licence. Credit Danny Ebanks, Jonathan N. Katz and Gary King, ElectIt.",
+      "title": "Upstream terms unspecified: the authors publish the data (\"We make these forecasts (including all data, methods, and procedures) public\") but state no licence. DataHub applies CC BY 4.0 to its compilation and changes; credit Danny Ebanks, Jonathan N. Katz and Gary King, ElectIt.",
       "path": "https://creativecommons.org/licenses/by/4.0/"
     }
   ],
@@ -74,7 +74,7 @@
           {
             "name": "model",
             "type": "string",
-            "description": "Which model made the forecast: `production` (the authors' LogisTiCC model, House from 1950 and Senate from 1960), `pre-1946 set A` (House 1868-1916) or `pre-1946 set B` (House and Senate 1918-1948), each fit on its own era's data.",
+            "description": "Which model made the forecast: `production` (the authors' LogisTiCC model, House from 1950 and Senate from 1960), `pre-1946 set A` (House 1868-1916) or `pre-1946 set B` (House and Senate 1918-1948), each fit on its own era's data. These are the years of the one-election-ahead forecasts; the in-sample reports start earlier (set A 1864, set B 1914, production House 1946 and Senate 1954). Results before 1946 come from the authors' extension of the model back to the 1860s, which they call preliminary.",
             "constraints": {
               "enum": [
                 "production",
@@ -139,7 +139,7 @@
           {
             "name": "model",
             "type": "string",
-            "description": "Which model made the forecast: `production` (the authors' LogisTiCC model, House from 1950 and Senate from 1960), `pre-1946 set A` (House 1868-1916) or `pre-1946 set B` (House and Senate 1918-1948), each fit on its own era's data.",
+            "description": "Which model made the forecast: `production` (the authors' LogisTiCC model, House from 1950 and Senate from 1960), `pre-1946 set A` (House 1868-1916) or `pre-1946 set B` (House and Senate 1918-1948), each fit on its own era's data. These are the years of the one-election-ahead forecasts; the in-sample reports start earlier (set A 1864, set B 1914, production House 1946 and Senate 1954). Results before 1946 come from the authors' extension of the model back to the 1860s, which they call preliminary.",
             "constraints": {
               "enum": [
                 "production",
@@ -293,7 +293,7 @@
           {
             "name": "mean_incumbent_party_loss_probability",
             "type": "number",
-            "description": "Mean across races of the forecast chance that the incumbent's party loses the seat (source column E.lose.prob; not described on the source page)."
+            "description": "Mean across races with an incumbent party (open seats excluded) of the forecast chance that party loses the seat (source column E.lose.prob; not described on the source page)."
           },
           {
             "name": "mean_close_race_probability",
@@ -327,7 +327,7 @@
           {
             "name": "model",
             "type": "string",
-            "description": "Which model made the forecast: `production` (the authors' LogisTiCC model, House from 1950 and Senate from 1960), `pre-1946 set A` (House 1868-1916) or `pre-1946 set B` (House and Senate 1918-1948), each fit on its own era's data.",
+            "description": "Which model made the forecast: `production` (the authors' LogisTiCC model, House from 1950 and Senate from 1960), `pre-1946 set A` (House 1868-1916) or `pre-1946 set B` (House and Senate 1918-1948), each fit on its own era's data. These are the years of the one-election-ahead forecasts; the in-sample reports start earlier (set A 1864, set B 1914, production House 1946 and Senate 1954). Results before 1946 come from the authors' extension of the model back to the 1860s, which they call preliminary.",
             "constraints": {
               "enum": [
                 "production",
@@ -381,12 +381,12 @@
           {
             "name": "democratic_candidate",
             "type": "string",
-            "description": "Democratic candidate (blank if none ran)."
+            "description": "Democratic candidate (blank if none ran, or if the source gives no name: 25 contested races)."
           },
           {
             "name": "republican_candidate",
             "type": "string",
-            "description": "Republican candidate, or the independent the model treats as the Republican side (blank if none ran)."
+            "description": "Republican candidate, or the independent the model treats as the Republican side (blank if none ran, or if the source gives no name: 30 contested races)."
           },
           {
             "name": "unopposed",
@@ -415,7 +415,7 @@
           {
             "name": "dem_share",
             "type": "number",
-            "description": "Result: Democratic share of the two-party vote (0 to 1)."
+            "description": "Result: Democratic share of the two-party vote (0 to 1), as the model scores it: 0.75 for an unopposed Democrat and 0.25 for an unopposed Republican; where an independent took the Republican side, the Democrat's share against the independent."
           },
           {
             "name": "forecast_dem_share",
@@ -540,7 +540,7 @@
           {
             "name": "incumbent_party_loss_probability",
             "type": "number",
-            "description": "Forecast chance that the party holding the seat loses it (blank for open seats in some years)."
+            "description": "Forecast chance that the party holding the seat loses it (blank for open seats)."
           },
           {
             "name": "pres_vote",
@@ -665,7 +665,7 @@
   "views": [
     {
       "name": "house-wrong-calls",
-      "title": "House forecasts now miss about 20 races an election, half as many as in the 1960s",
+      "title": "Since 2020, House forecasts have missed about 20 races an election, half as many as in the 1960s",
       "description": "Contested House races where the favourite of a forecast built only from earlier elections lost, 1950 to 2024. Wave years such as 1966, 1994 and 2010 stand out.",
       "resourceName": "wrong-calls-by-year",
       "specType": "plot",

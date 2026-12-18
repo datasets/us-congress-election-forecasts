@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")/.."
 base=https://gking.harvard.edu/electit/qoi
-ua="DataHub-Commons/1.0 (+https://datahub.io/core/us-congress-election-forecasts)"
+ua="datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)"
 curl -fsSL -A "$ua" "$base/index.json" -o archive/index.json
 for f in election_reports candidate_effects district_reports_one_election_ahead; do
   curl -fsSL -A "$ua" "$base/$f.csv.json" -o "archive/$f.csv.json"
