@@ -665,7 +665,7 @@
   "views": [
     {
       "name": "house-wrong-calls",
-      "title": "Since 2020, House forecasts have missed about 20 races an election, half as many as in the 1960s",
+      "title": "House forecasts missed about 20 races an election in 2020-2024, fewer than half as many as in the 1960s",
       "description": "Contested House races where the favourite of a forecast built only from earlier elections lost, 1950 to 2024. Wave years such as 1966, 1994 and 2010 stand out.",
       "resourceName": "wrong-calls-by-year",
       "specType": "plot",

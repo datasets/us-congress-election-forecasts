@@ -5,7 +5,7 @@ How often does a forecast pick the wrong winner of a US House race? This dataset
 - **House races have got easier to call.** The forecast picked the wrong winner in about 45 contested House races an election in the 1960s and about 20 in 2020-2024. Since 1950 its worst year was 1966 (60 of 381); its best were 2004 and 2016 (11 each). In 2024 it missed 12 of 407.
 - **The misses cluster in wave years.** Since 1950 nine elections brought more than 50 wrong calls, among them 1966, 1974, 1994 and 2010, when a national swing moved many seats the same way at once.
 - **The stated uncertainty is about right.** On average 96% of contested House results fell inside the forecast's 95% interval. Of about 14,500 contested House races since 1950, one fell outside the 99.99% interval.
-- **Senate races are harder.** Nearly three contested Senate races in ten were called wrong in the 1970s, one in nine in the 2020s.
+- **Senate races are harder.** Nearly three contested Senate races in ten were called wrong in the 1970s, one in nine in 2020-2024.
 - **A few candidates are worth several points.** The largest estimated candidate effect is Gene Taylor's (Democrat, Mississippi): almost 9 points of the two-party vote in a close race above what his district's lean and incumbency predict.
 
 ## Data
